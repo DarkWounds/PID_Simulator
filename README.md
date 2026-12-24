@@ -2,7 +2,7 @@
 
 An interactive PID controller simulator: a **FastAPI** backend runs the simulation and a web page lets you tune **Kp**, **Ki** and **Kd** with sliders and see the response instantly. A desktop version with matplotlib is included too.
 
-<!-- Add a screenshot or GIF of the web page here, e.g. ![demo](docs/pid.gif) -->
+![P leaves an error, PI removes it, and then I turn up Ki and Kp](docs/pid.gif)
 
 ## Features
 
