@@ -58,3 +58,7 @@ Desktop version: `python PIDClass.py`
 ## Tech
 
 Python · FastAPI · Pydantic · Uvicorn · HTML/CSS/JavaScript (canvas) · Matplotlib
+
+## License
+
+MIT, see [LICENSE](LICENSE).
